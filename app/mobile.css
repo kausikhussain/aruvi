@@ -1,0 +1,37 @@
+/* Dedicated Mobile & Small-Screen Art-Direction Overrides (kept isolated from desktop) */
+
+@keyframes nilambari-ribbon-slide {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-ribbon-slide {
+  animation: nilambari-ribbon-slide 34s linear infinite;
+}
+
+@media (max-width: 767px) {
+  .atelier-heading {
+    font-size: clamp(1.9rem, 7.6vw, 2.7rem);
+  }
+
+  /* Guarantee zero horizontal overflow and clean single-screen spacing above ribbon */
+  section,
+  footer {
+    max-width: 100vw;
+  }
+
+  /* Ensure touch controls comfortably meet >= 44px hit height where primary */
+  .pill-btn {
+    min-height: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ribbon-slide {
+    animation: none;
+  }
+}

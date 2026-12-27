@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+tsconfig.tsbuildinfo
+
+# Generated raw PNG masters (built from supplied studio assets via scripts/import-*.mjs)
+public/media/raw/
+
+# Testing & Playwright
+playwright-report/
+test-results/
+coverage/
+.vitest/
+
+# Local caches & temp (used to avoid low disk space on C:)
+.tmp/
+.cache/
+.vercel/
+
+# Unprocessed local studio source masters & offline visual reference captures
+Studio shoot/
+Six Mood Images/
+Try the look/
+Endless Saree/
+On the Rail/
+ARUVI_All_Sarees_42_PNG/
+ARUVI_Bridal_Seven_Lamps_PNG/
+Clips for reel.mp4
+screenshots/
+docs/contact-sheets/
+
+# SQLite local runtime files
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

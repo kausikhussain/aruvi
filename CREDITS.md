@@ -1,0 +1,6 @@
+# Credits & Brand Disclosure — ARUVI
+
+- **Brand & Concept**: `ARUVI` (`ESTD 1952` heritage treatment) is an editable demonstration fashion & digital textile house concept built with authentic software engineering, procedural silk shaders, and strict design-lock visual fidelity.
+- **Merchant Disclosure**: Product titles, demo rupee prices (`₹`), promotional bundle discounts (`10%`), origin labels, and "Estd 1952" crest copy are illustrative demo fixtures unless overridden by verified merchant configuration (`NEXT_PUBLIC_LIVE_MERCHANT=1`). No unverified stock promises, courier SLAs, or real artisan identity claims are published.
+- **Visual Assets**: Hero model portrait 02 is an ARUVI editorial cutout with palette-calibrated variants across Hero 01 & 03–08; remaining look, endless, catalogue, rail, bridal, and vertical reel visuals are curated studio assets tracked with publication and rights status in `content/assets.manifest.ts` and `content/shotRequests.ts`.
+- **Technology Stack**: Next.js `16.5.3` (App Router, Turbopack), React `19`, TypeScript strict mode, Tailwind CSS `4`, Three.js `0.180` + custom GLSL warp/weft/zari shaders, `node:sqlite`, Zustand, Zod, Vitest, and Playwright.

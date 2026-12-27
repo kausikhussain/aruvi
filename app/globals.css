@@ -1,0 +1,113 @@
+@import "tailwindcss";
+@import "./tokens.css";
+@import "./mobile.css";
+
+html {
+  scroll-behavior: auto;
+  scroll-padding-bottom: var(--ribbon-h);
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  padding-bottom: var(--ribbon-h);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Stitched Woven Gold Headline in Hero */
+.hero-stitched-type {
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 0.96;
+  font-size: clamp(3.4rem, 6.9vw, 8.2rem);
+  word-spacing: 0.08em;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.14) 0px,
+      rgba(255, 255, 255, 0.14) 2px,
+      rgba(105, 62, 12, 0.12) 2px,
+      rgba(105, 62, 12, 0.12) 4px
+    ),
+    linear-gradient(155deg, #fff5cd 0%, #f1cc71 38%, #c7902e 78%, #f8df97 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 6px 14px rgba(24, 5, 16, 0.45));
+}
+
+.hero-stitched-type-sm {
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1;
+  font-size: clamp(1.95rem, 8vw, 2.75rem);
+  word-spacing: 0.08em;
+  background-image: linear-gradient(155deg, #fff5cd 0%, #f1cc71 45%, #c7902e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 4px 10px rgba(24, 5, 16, 0.5));
+}
+
+/* Utilities */
+.scrollbar-none {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes aruvi-halo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Falling Marigold Petals in Bridal Corridor */
+.bridal-petal {
+  position: absolute;
+  top: -28px;
+  pointer-events: none;
+  background: transparent;
+  border-radius: 0;
+  opacity: 0.78;
+  filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.36));
+  animation-name: aruvi-petal-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes aruvi-petal-fall {
+  0% {
+    transform: translate3d(0, -10px, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.75;
+  }
+  85% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translate3d(38px, 102vh, 0) rotate(260deg);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .bridal-petal {
+    display: none;
+  }
+}
