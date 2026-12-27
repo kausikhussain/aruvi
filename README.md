@@ -2,13 +2,13 @@
 
 <br />
 
-<img src="app/icon.svg" alt="ARUVI Crest" width="56" height="56" />
+<img src="app/icon.svg" alt="ARUVI Crest" width="58" height="58" />
 
 # ARUVI
 
 ### *Silk for the woven divine.*
 
-**An interactive Indian silk atelier and spatial commerce flagship where every surface behaves like cloth.**
+**An ultra-luxury Indian silk digital atelier and spatial commerce flagship where every interface behaves like woven cloth.**
 
 [![Live Storefront](https://img.shields.io/badge/Live%20Atelier-aruvi--inky.vercel.app-8E1B2C?style=for-the-badge&logo=vercel&logoColor=white)](https://aruvi-inky.vercel.app)
 [![Next.js 16.5](https://img.shields.io/badge/Next.js-16.5.3-15110D?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org)
@@ -22,36 +22,148 @@
 
 <br />
 
+<img src="docs/previews/desktop-01-hero.webp" alt="ARUVI Hero — Magenta Shot Silk draped behind single-model editorial cutout with stitched gold typography" width="100%" />
+
 </div>
 
 ---
 
-## Philosophy
+## Creative Philosophy
 
-**Everything on the page behaves like cloth.**
+**One material. Ten expressions. Everything on the page behaves like cloth.**
 
-Built with Next.js App Router, React 19, custom GLSL shaders on Three.js, CSS hardware composition, and relational SQLite commerce (`node:sqlite`), **ARUVI** unifies real-time fabric simulation with real editorial photography across ten curated chapters—from a stitched velvet opening curtain to a three-silk handloom configurator—while gracefully degrading when WebGL is unavailable or `prefers-reduced-motion` is enabled.
+Built with Next.js App Router, React 19, custom GLSL warp/weft shaders on Three.js, Verlet cloth physics, and integer-paise SQLite commerce (`node:sqlite`), **ARUVI** pairs tactile digital fabric engineering with genuine studio photography across ten continuous chapters—from the stitched opening hero wipe to an interactive handloom weaving three silks into one finished saree—while gracefully degrading when WebGL is disabled or `prefers-reduced-motion` is enabled.
 
 ---
 
-## The Ten Editorial Chapters
+## Atelier Visual Tour
 
-| # | Chapter | Spatial Experience & Craft Engineering | Route / Anchor |
+### `01 — Six Moods & Try the Look`
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/previews/desktop-02-moods.webp" alt="Six Moods — Pointed temple arches with WebGL silk curtains" width="100%" />
+      <br />
+      <sub><b>Chapter 02 · Six Moods. Timeless drapes.</b><br/>Pointed temple arches parted on interaction to reveal six curated campaign moods with deep links into filtered collections.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/previews/desktop-03-look.webp" alt="Try the Look — 8 full-length models and 6 styled pieces" width="100%" />
+      <br />
+      <sub><b>Chapter 03 · Try the Look.</b><br/>Eight full-length ensemble lineups paired with six isolated studio packshots and live 10% bundle calculation.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/previews/desktop-04-look-zoom.webp" alt="Try the Look — Optical focal zoom on Coral and Pearl Choker" width="100%" />
+      <br />
+      <sub><b>Interactive Piece Inspection (Optical Zoom)</b><br/>Hovering or pinning jewellery anchors a calibrated zoom cleanly onto the exact worn piece without clipping crown or bangles.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/previews/desktop-05-endless.webp" alt="The Muse — Continuous 3D Catmull-Rom undulating saree ribbon" width="100%" />
+      <br />
+      <sub><b>Chapter 04 · One endless saree.</b><br/>A continuous 3D Catmull-Rom saree ribbon weaving 10 dark theatre campaign panels through metallic zari margins.</sub>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+### `02 — The 42-Weave Archive, Boutique Rail & Silk Reels`
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/previews/desktop-06-catalogue.webp" alt="Find your forever saree — 42 saree wheel arc and zari mandala cards" width="100%" />
+      <br />
+      <sub><b>Chapter 05 · Find your forever saree.</b><br/>42 verified weaves arranged across a draggable circular arc and filterable grid with rotating zari mandala crests.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/previews/desktop-07-rail.webp" alt="Every silk on the rail — 13 sarees suspended across brass rail" width="100%" />
+      <br />
+      <sub><b>Chapter 06 · Every silk, on the rail.</b><br/>All 13 silk sarees aligned simultaneously along a slanted brass rod using synchronous CSS <code>cqw</code> sizing and 8-node Verlet swing physics.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/previews/desktop-08-films.webp" alt="Silk in motion — 5 editorial 9:16 video reels" width="100%" />
+      <br />
+      <sub><b>Chapter 07 · Silk, in motion.</b><br/>Five 9:16 fashion film stories with hover preview playback, ambient Web Audio room tone, and full-screen caption modals.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/previews/desktop-09-bridal.webp" alt="The Bridal Collection — Seven antique kutthuvilakku lamps illuminating Arakku Nischayam bride" width="100%" />
+      <br />
+      <sub><b>Chapter 08 · The Bridal Collection.</b><br/>Pointer-carried diya radiance igniting seven antique brass lamps to reveal the marigold-framed bride and drifting gold petals.</sub>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+### `03 — Handloom Configurator & Editorial Finale`
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/previews/desktop-10-loom.webp" alt="Three silks one weave — Woven custom saree off the wooden loom" width="100%" />
+      <br />
+      <sub><b>Chapter 09 · Three silks, one weave.</b><br/>Interactive 3D rosewood loom combining visitor-chosen <b>Border</b>, <b>Body</b>, and <b>Pallu</b> silks into a live 1024px cloth weave and 10% bundle.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/previews/desktop-11-footer.webp" alt="ARUVI stitched gold wordmark over maroon folded silk footer" width="100%" />
+      <br />
+      <sub><b>Chapter 10 · Atelier Finale & Ribbon.</b><br/>Stitched display wordmark over folded maroon zari silk with newsletter subscription and structured navigation links.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Responsive Mobile Atelier (`390 × 844`)
+
+<div align="center">
+
+<table>
+  <tr>
+    <td width="25%" align="center">
+      <img src="docs/previews/mobile-01-hero.webp" alt="Mobile Hero — Vertical silk swatch column & CTA pills" width="100%" />
+      <br /><sub><b>Hero & Vertical Swatches</b></sub>
+    </td>
+    <td width="25%" align="center">
+      <img src="docs/previews/mobile-02-moods.webp" alt="Mobile Six Moods — Arch window carousel" width="100%" />
+      <br /><sub><b>Six Moods Carousel</b></sub>
+    </td>
+    <td width="25%" align="center">
+      <img src="docs/previews/mobile-03-look.webp" alt="Mobile Try the Look — Touch ensemble tray" width="100%" />
+      <br /><sub><b>Try the Look Touch Tray</b></sub>
+    </td>
+    <td width="25%" align="center">
+      <img src="docs/previews/mobile-04-catalogue.webp" alt="Mobile Catalogue — Responsive filter bar & card arc" width="100%" />
+      <br /><sub><b>Forever Saree Archive</b></sub>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+## Chapter Map & Visual Tokens
+
+| # | Chapter | Craft & Technical Mechanics | Live Anchor |
 |:-:|:---|:---|:---|
-| `01` | **Opening Curtain & Hero** | Stitched gold display headline deformed onto a custom `88×38` GLSL silk mesh (`uWarp`, `uWeft`, `uZari`, `uBorder`) with reversible touch/mouse fold wipes linking `8` single-model sarees and synchronized clip-path portraits. | [`#hero`](https://aruvi-inky.vercel.app/#hero) |
-| `02` | **Six Moods** | Six pointed temple arches framing WebGL-shaded pleated silk curtains parted on click/keyboard (`ArrowLeft` / `ArrowRight`), revealing curated lifestyle plates with exclusive `Step inside` catalogue deep-links. | [`#moods`](https://aruvi-inky.vercel.app/#moods) |
-| `03` | **Try the Look** | Full-length studio ensemble browser across `8` complete looks (`48` isolated jewellery, blouse, and silk packshots) featuring coordinate-anchored optical zoom, blouse sizing, and `10%` grouped bundle pricing. | [`#full-look`](https://aruvi-inky.vercel.app/#full-look) |
-| `04` | **The Muse — Endless Saree** | Continuous 3D Catmull-Rom undulating S-curve saree ribbon stitching `10` nocturnal editorial campaign panels alongside a woven Zari border strip and pointer-drag inertia. | [`#endless`](https://aruvi-inky.vercel.app/#endless) |
-| `05` | **Find Your Forever Saree** | Complete `42`-weave collection presented in an interactive fanned wheel arc and switchable list grid with faceted category/colour/INR price filters, live search, sort, and rotating zari mandala cards. | [`#catalogue`](https://aruvi-inky.vercel.app/#catalogue) |
-| `06` | **Every Silk, On the Rail** | Slanted brass boutique rack carrying `29` pieces (`13` silk sarees displayed simultaneously across desktop viewports via synchronous CSS `cqw` sizing) with 8-node Verlet spring pendulum physics and garment inspection modals. | [`#rail`](https://aruvi-inky.vercel.app/#rail) |
-| `07` | **Silk in Motion** | `9:16` editorial fashion film carousel (`5` motion stories) with hover/focus stream activation, keyboard-accessible story modal playback, and WebVTT caption endpoints. | [`#films`](https://aruvi-inky.vercel.app/#films) |
-| `08` | **The Bridal Collection** | Interactive pre-dawn sandstone corridor lit by pointer-carried diya glow across `7` antique brass *kutthuvilakku* lamps, marigold garland arch framing, floating organic petals, and non-occluding bridal cross-dissolves. | [`#bridal`](https://aruvi-inky.vercel.app/#bridal) |
-| `09` | **Three Silks, One Weave** | Interactive 3D teak & rosewood loom (`4` batched `InstancedMesh` warp passes across `105` strands) weaving visitor-selected **Border**, **Body**, and **Pallu** silks into a live `1024px` cloth texture and discounted 3-silk bundle. | [`#loom`](https://aruvi-inky.vercel.app/#loom) |
-| `10` | **Maroon Ribbon & Atelier Footer** | Desktop `16`-node spring-wave silk ticker with global motion pause (`❚❚` / `▶`), atelier newsletter subscription with verified unsubscribe tokens, and concierge links. | [`#footer`](https://aruvi-inky.vercel.app/#footer) |
+| `01` | **Hero** | `88×38` vertex GLSL cloth wave mesh + `2048px` diagonal-stitch canvas overlay + reversible swipe wipe | [`#hero`](https://aruvi-inky.vercel.app/#hero) |
+| `02` | **Six Moods** | `6` WebGL folded silk curtains + CSS clip-path arch fallback + keyboard carousel stepping | [`#moods`](https://aruvi-inky.vercel.app/#moods) |
+| `03` | **Try the Look** | `8` looks × `6` pieces (`48` packshots), dual-res portrait probe with soft-hold fallback, blouse sizing | [`#full-look`](https://aruvi-inky.vercel.app/#full-look) |
+| `04` | **One Endless Saree** | `CatmullRomCurve3` ribbon mesh (`10` panels), seamless Zari join shader, drag velocity inertia | [`#endless`](https://aruvi-inky.vercel.app/#endless) |
+| `05` | **Find Your Forever Saree** | `42` weaves, rotating conic mandala halo, search/colour/INR/category filters, persistent return state | [`#catalogue`](https://aruvi-inky.vercel.app/#catalogue) |
+| `06` | **Every Silk, On the Rail** | `29` pieces (`13` silk sarees, half sarees, blouses), `cqw` container sizing, `VerletChain` brushing | [`#rail`](https://aruvi-inky.vercel.app/#rail) |
+| `07` | **Silk, in Motion** | `5` vertical `9:16` reels, intersection auto-pause, accessible story player modal + WebVTT API | [`#films`](https://aruvi-inky.vercel.app/#films) |
+| `08` | **The Bridal Collection** | Pre-dawn sandstone shader with `8`-light radial illumination, marigold arch & floating petals | [`#bridal`](https://aruvi-inky.vercel.app/#bridal) |
+| `09` | **Three Silks, One Weave** | `4` `InstancedMesh` warp passes (`105` strands), shuttle beat physics, `1024px` live woven cloth | [`#loom`](https://aruvi-inky.vercel.app/#loom) |
+| `10` | **Ribbon & Footer** | `JellyRibbon` (`16`-spring zero-re-render SVG path), global pause toggle (`❚❚` / `▶`), newsletter actions | [`#footer`](https://aruvi-inky.vercel.app/#footer) |
 
----
-
-## Visual System & Palette
+<br />
 
 | Token | Hex | Surface Role |
 |:---|:---|:---|
@@ -59,13 +171,13 @@ Built with Next.js App Router, React 19, custom GLSL shaders on Three.js, CSS ha
 | `--warm-black` | `#1C1512` | High-contrast cards and charcoal surfaces |
 | `--muted` | `#6F685F` | Eyebrow hairlines, secondary prices, and metadata |
 | `--gold` | `#B8862F` | Metallic zari accents, card trim, and stitched highlights |
-| `--gold-light` | `#E2B65C` | Gradient word highlights, ring highlights, and focus rings |
-| `--kumkum` | `#8E1B2C` | Primary CTA pills (`pill-btn--kumkum`) and active wishlist state |
-| `--kumkum-deep` | `#5D1320` | Pressed hover depth and stitched crest borders |
-| `--paper` | `#FFFFFF` | Studio white editorial gallery floors |
-| `--paper-warm` | `#FAF8F4` | Loom & product surface warmth |
-| `--theatre` | `#170C0A` | Dark theatrical WebGL backdrops (`#endless`, `#bridal`) |
-| `--ribbon` | `#2B0C15` | Fixed bottom silk ticker ribbon and atelier footer |
+| `--gold-light` | `#E2B65C` | Gradient word highlights, focus rings, and hairline dividers |
+| `--kumkum` | `#8E1B2C` | Primary CTA pills (`pill-btn--kumkum`) and active wishlist accents |
+| `--kumkum-deep` | `#5D1320` | Pressed states and deep silk borders |
+| `--paper` | `#FFFFFF` | Clean white editorial gallery stages |
+| `--paper-warm` | `#FAF8F4` | Warm ivory floor & card interiors |
+| `--theatre` | `#170C0A` | Nocturnal WebGL stage backdrop (`#endless`, `#bridal`) |
+| `--ribbon` | `#2B0C15` | Fixed bottom silk ticker & stitched footer finale |
 
 ---
 
@@ -73,62 +185,53 @@ Built with Next.js App Router, React 19, custom GLSL shaders on Three.js, CSS ha
 
 ```mermaid
 flowchart TB
-  subgraph Client["App Router + Interactive Client Layer"]
-    UI["10 Editorial Sections<br/>(Hero -> Moods -> Look -> Endless -> Catalogue -> Rail -> Films -> Bridal -> Loom -> Footer)"]
-    Stage["Unified StageCoordinator<br/>Single Shared WebGL Canvas + DOM Ticker + QualityGovernor"]
-    Store["Zustand Persistent Store<br/>Zod Schema Envelope + Bundle Repricing + Undo Stack"]
+  subgraph Client["App Router + Spatial Presentation Layer"]
+    UI["10 Editorial Chapters<br/>(Hero -> Moods -> Look -> Endless -> Catalogue -> Rail -> Films -> Bridal -> Loom -> Footer)"]
+    Stage["Unified StageCoordinator<br/>Single Shared WebGL Canvas · DOM Ticker · QualityGovernor"]
+    Store["Zustand Persistent Store<br/>Zod Envelope · Grouped Bundle Repricing · Undo Stack"]
     UI --> Stage
     UI --> Store
   end
 
-  subgraph Catalog["Content & Verified Asset Governance"]
-    Manifest["Type-Safe Schemas & Asset Manifests<br/>(42 Sarees · 29 Rail · 8 Looks · 7 Bridal · 6 Moods · 10 Endless)"]
+  subgraph Catalog["Content & Verified Media Governance"]
+    Manifest["Type-Safe Schemas & Manifests<br/>(42 Sarees · 29 Rail · 8 Looks · 7 Bridal · 6 Moods · 10 Endless)"]
     Media["AVIF-First Picture Delivery<br/>(/public/media/* WebP + AVIF pairs + ?v= cache tokens)"]
     UI --> Manifest --> Media
   end
 
-  subgraph Server["Next.js Route Handlers & Commerce Engine"]
-    Quote["Integer-Paise Quote & Pricing Engine<br/>(10% Grouped Bundle Verification · Server Totals)"]
+  subgraph Server["Serverless Route Handlers & Commerce Engine"]
+    Quote["Integer-Paise Quote & Pricing Engine<br/>(10% Grouped Bundle Rules · Server Totals)"]
     DB["SQLite Persistence Layer (node:sqlite)<br/>WAL + Additive Migrations 001/002 · Vercel /tmp Fallback"]
-    Admin["Fail-Closed Admin & Security Gates<br/>(HMAC Webhooks · Session Auth · Serviceability PINs)"]
+    Admin["Fail-Closed Admin & Security Gates<br/>(HMAC Webhooks · Session Auth · PIN Serviceability)"]
     Store --> Quote --> DB
     Admin --> DB
   end
 ```
 
-### Repository Organization
+### Repository Layout
 
 ```text
 aruvi/
 ├── app/                  # App Router pages (/, /catalogue, /sarees/[slug], /pieces/[slug], /checkout, /orders, /admin) & API routes
 ├── components/           # Shared atelier shell, FloatingMenu, JellyRibbon, MediaSlot (<picture> AVIF), SharedStageCanvas, drawers
-├── config/               # Centralized merchant-gated BrandConfig, palette, nav links & section copy (config/brand.ts)
-├── content/              # Verified product data, Zod schemas, studio asset manifests & shot governance
+├── config/               # Merchant-gated BrandConfig, palette hexes, nav anchors & copy (config/brand.ts)
+├── content/              # Verified garment data, Zod schemas, asset manifests & shot governance
 ├── engine/               # Unified StageCoordinator, GLSL silk shaders (silkShader.ts), Verlet springs, off-thread decode, QualityGovernor
-├── hooks/                # Shared transient UI interaction hooks
-├── lib/                  # Integer-paise pricing, quoteEngine, SQLite client & additive migrations, ordersStore, adminAuth, serviceability
-├── sections/             # Isolated section orchestrators across all 10 editorial chapters
-├── store/                # Validated Zustand + localStorage bag, wishlist, filter & origin restoration store
-├── public/media/         # Curated WebP + AVIF photography, textures & 9:16 H.264/MP4 clips
-├── scripts/              # Asset validators, release hygiene scan, bundle analyzer & SQLite dev seed
-├── tests/                # Vitest unit/SQLite/API suite (29 tests) & Playwright multi-viewport E2E QA
-└── docs/                 # Architecture specs, security review, deployment runbook & measured performance reports
+├── hooks/                # Shared transient UI hooks
+├── lib/                  # Integer-paise pricing, quoteEngine, SQLite client + migrations, ordersStore, adminAuth, serviceability
+├── sections/             # Isolated section orchestrators across all 10 interactive chapters
+├── store/                # Validated Zustand bag, wishlist, filter & scroll-origin store
+├── public/media/         # Curated WebP + AVIF editorial photography, zari textures & 9:16 video clips
+├── scripts/              # Asset integrity checks, release hygiene scanner, bundle analyzer & SQLite dev seed
+├── tests/                # Vitest unit/SQLite/API tests (29 passing) & Playwright multi-viewport E2E suite
+└── docs/                 # Architecture specs, preview screenshots, security review, deployment runbook & perf reports
 ```
-
----
-
-## Key Engineering Highlights
-
-- **Single-Canvas WebGL Orchestration:** [StageCoordinator](engine/stage.ts) drives a single fixed WebGL context using viewport scissor clipping and throttled `IntersectionObserver` bounds, paired with adaptive DPR scaling (`QualityGovernor`), hardware `InstancedMesh` batching (`105` loom warps rendered in `4` draw calls), and complete geometry/material/texture cleanup on exit.
-- **Zero-React-Re-Render Motion:** [JellyRibbon](components/JellyRibbon.tsx) and [FloatingMenu](components/FloatingMenu.tsx) drive 60 Hz SVG spring ripples and scroll progress (`scaleX`) directly on DOM/compositor properties without triggering React tree reconciliation on scroll or rAF frames.
-- **AVIF Content Negotiation & Preload Gating:** [MediaSlot](components/MediaSlot.tsx) pairs deterministic `.webp` fallback `src` attributes with `<source type="image/avif">` across `170` image assets (`~30%` raw byte reduction), while deferring below-the-fold preloads (`FullLook`, `Bridal`, `Catalogue`, `Endless`) until scroll proximity.
-- **Authoritative Server Commerce:** Checkout quotes, grouped `10%` look/loom discounts, PIN code serviceability, atomic inventory reservations, returns/cancellations, HMAC payment/webhook verification, and fail-closed admin consoles execute server-side in integer paise (`₹`) via `node:sqlite`.
 
 ---
 
 ## Measured Production Performance
 
-All benchmarks were measured against the running production Next.js `16.5.3` server using Playwright Chromium CDP (`desktop 1920×1080`, `laptop 1366×768`, and `4x` CPU-throttled `mobile 390×844`):
+All metrics were recorded against the live production Next.js `16.5.3` build using Playwright Chromium CDP (`desktop 1920×1080`, `laptop 1366×768`, and `4x` CPU-throttled `mobile 390×844`):
 
 | Metric | Desktop `1920×1080` | Laptop `1366×768` | Mobile `390×844` (`4x` CPU) |
 |:---|---:|---:|---:|
@@ -140,7 +243,7 @@ All benchmarks were measured against the running production Next.js `16.5.3` ser
 | **Load Complete (`loadEventEnd`)** | `498 ms` → **`240 ms`** (`-51.8%`) | `412 ms` → **`289 ms`** (`-29.9%`) | `1,113 ms` → `1,155 ms` |
 | **Console & Page Errors** | `0` | `0` | `0` |
 
-Full benchmark methodology, per-section asset breakdowns, and trace counters are documented in [aruvi-performance-baseline.md](docs/aruvi-performance-baseline.md) and [aruvi-final-performance-report.md](docs/aruvi-final-performance-report.md).
+Full benchmark methodology and trace metrics are documented in [aruvi-performance-baseline.md](docs/aruvi-performance-baseline.md) and [aruvi-final-performance-report.md](docs/aruvi-final-performance-report.md).
 
 ---
 
@@ -180,7 +283,7 @@ npx playwright test tests/e2e/atelier.spec.ts --project=chromium
 
 | Domain | Reference Documents |
 |:---|:---|
-| **Architecture & Rendering** | [ARCHITECTURE.md](docs/ARCHITECTURE.md) · [DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md) · [SILK_SHADER.md](docs/SILK_SHADER.md) · [CLOTH_SIMULATION.md](docs/CLOTH_SIMULATION.md) · [ANIMATION_ARCHITECTURE.md](docs/ANIMATION_ARCHITECTURE.md) · [DECISIONS.md](DECISIONS.md) |
+| **Architecture & Shaders** | [ARCHITECTURE.md](docs/ARCHITECTURE.md) · [DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md) · [SILK_SHADER.md](docs/SILK_SHADER.md) · [CLOTH_SIMULATION.md](docs/CLOTH_SIMULATION.md) · [ANIMATION_ARCHITECTURE.md](docs/ANIMATION_ARCHITECTURE.md) · [DECISIONS.md](DECISIONS.md) |
 | **Data & Commerce** | [CONTENT_MODEL.md](docs/CONTENT_MODEL.md) · [COMMERCE_ARCHITECTURE.md](docs/COMMERCE_ARCHITECTURE.md) |
 | **Security, QA & Deployment** | [SECURITY_REVIEW.md](docs/SECURITY_REVIEW.md) · [ACCESSIBILITY_REPORT.md](docs/ACCESSIBILITY_REPORT.md) · [TESTING_REPORT.md](docs/TESTING_REPORT.md) · [DEPLOYMENT.md](docs/DEPLOYMENT.md) |
 | **Performance Engineering** | [PERFORMANCE_REPORT.md](docs/PERFORMANCE_REPORT.md) · [aruvi-performance-baseline.md](docs/aruvi-performance-baseline.md) · [aruvi-final-performance-report.md](docs/aruvi-final-performance-report.md) |
@@ -189,4 +292,4 @@ npx playwright test tests/e2e/atelier.spec.ts --project=chromium
 
 ## Disclosure
 
-By default, ARUVI boots in curated showcase mode (`Concept showcase · Illustrative pricing`), keeping live payments and `/admin` fail-closed (`HTTP 503`) unless merchant credentials are supplied via environment variables per [DEPLOYMENT.md](docs/DEPLOYMENT.md) and [CREDITS.md](CREDITS.md).
+By default, ARUVI boots in showcase mode (`Concept showcase · Illustrative pricing`), keeping live payments and `/admin` fail-closed (`HTTP 503`) unless merchant credentials are configured per [DEPLOYMENT.md](docs/DEPLOYMENT.md) and [CREDITS.md](CREDITS.md).
