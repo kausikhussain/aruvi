@@ -1,0 +1,37 @@
+# Dependencies & Build Outputs
+node_modules/
+.next/
+out/
+.vercel/
+tsconfig.tsbuildinfo
+next-env.d.ts
+
+# Environment & Local State
+.env
+.env.local
+.env.*.local
+.tmp/
+.cache/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+
+# Testing Artifacts
+playwright-report/
+test-results/
+coverage/
+.vitest/
+
+# Local Studio Masters & Reference Assets (not required in deployment)
+public/media/raw/
+Studio shoot/
+Six Mood Images/
+Try the look/
+Endless Saree/
+On the Rail/
+ARUVI_All_Sarees_42_PNG/
+ARUVI_Bridal_Seven_Lamps_PNG/
+Clips for reel.mp4
+screenshots/
+docs/contact-sheets/
